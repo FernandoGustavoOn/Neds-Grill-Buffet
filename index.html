@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ned's Grill Buffet - Churrasco premium e buffet completo para seus eventos. Aniversários, coquetéis, formaturas e confraternizações em Brasília/DF.">
+    <meta name="keywords" content="churrasqueiro, buffet, eventos, aniversário, formatura, coquetel, Brasília">
+    <title>Ned's Grill Buffet - Churrasco Premium + Buffet Completo para Eventos</title>
+
+    <link rel="icon" type="image/png" sizes="32x32" rel="icon" href=".../icons8-faca-ios_filled-32.png">
+    <!-- <link  type="image/png" href="assets/favicon32x32.png"> -->
+    <a target="_blank" href="https://icons8.com/icon/8469/knife">Faca</a> ícone por <a target="_blank" href="https://icons8.com">Icons8</a>
+
+    <!-- Fontes Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Ícones Lucide -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ==========================================
+        HEADER FIXO (STICKY)
+        ========================================== -->
+    <header class="header" id="header" role="banner">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-text">Ned's Grill Buffet</span>
+                </div>
+                <nav class="nav" id="nav" role="navigation" aria-label="Menu principal">
+                    <ul class="nav-list" role="menubar">
+                        <li role="none"><a href="#inicio" class="nav-link" role="menuitem">Início</a></li>
+                        <li role="none"><a href="#servicos" class="nav-link" role="menuitem">Serviços</a></li>
+                        <li role="none"><a href="#eventos" class="nav-link" role="menuitem">Eventos</a></li>
+                        <li role="none"><a href="#como-funciona" class="nav-link" role="menuitem">Como Funciona</a></li>
+                        <li role="none"><a href="#cardapio" class="nav-link" role="menuitem">Cardápio</a></li>
+                        <li role="none"><a href="#depoimentos" class="nav-link" role="menuitem">Depoimentos</a></li>
+                        <li role="none"><a href="#galeria" class="nav-link" role="menuitem">Galeria</a></li>
+                        <li role="none"><a href="#faq" class="nav-link" role="menuitem">FAQ</a></li>
+                        <li role="none"><a href="#contato" class="nav-link" role="menuitem">Contato</a></li>
+                    </ul>
+                    <!-- Botão WhatsApp dentro do menu mobile -->
+                    <a href="https://wa.me/5561999999999?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento%20para%20meu%20evento." target="_blank" class="btn-whatsapp-mobile" aria-label="Fale conosco no WhatsApp">
+                        <i data-lucide="message-circle"></i>
+                        <span>Falar no WhatsApp</span>
+                    </a>
+                </nav>
+                <a href="https://wa.me/5561999999999" target="_blank" class="btn-whatsapp-header" aria-label="Fale conosco no WhatsApp">
+                    <i data-lucide="message-circle"></i>
+                    <span>WhatsApp</span>
+                </a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================
+        HERO SECTION (PRIMEIRA DOBRA)
+        ========================================== -->
+    <main role="main">
+    <section class="hero" id="inicio" role="region" aria-label="Seção principal">
+        <div class="hero-bg-effects" aria-hidden="true"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Churrasco Premium + Buffet Completo para o seu evento
+                </h1>
+                <p class="hero-subtitle">
+                    Aniversários, coquetéis, formaturas e confraternizações — com sabor e organização impecáveis.
+                </p>
+                <div class="hero-cta">
+                    <a href="https://wa.me/5561999999999?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento%20para%20meu%20evento." target="_blank" class="btn btn-primary pulse-glow" id="heroCta">
+                        <i data-lucide="message-circle"></i>
+                        Solicitar Orçamento no WhatsApp
+                    </a>
+                    <a href="#cardapio" class="btn btn-secondary">
+                        <i data-lucide="utensils-crossed"></i>
+                        Ver Cardápio
+                    </a>
+                </div>
+                <div class="hero-highlights">
+                    <div class="highlight-card">
+                        <i data-lucide="users"></i>
+                        <span>Equipe Profissional</span>
+                    </div>
+                    <div class="highlight-card">
+                        <i data-lucide="award"></i>
+                        <span>Qualidade Premium</span>
+                    </div>
+                    <div class="highlight-card">
+                        <i data-lucide="clock"></i>
+                        <span>Pontualidade Garantida</span>
+                    </div>
+                    <div class="highlight-card">
+                        <i data-lucide="sparkles"></i>
+                        <span>Organização Impecável</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </section>
+    <!-- ==========================================
+        SEÇÃO SERVIÇOS
+        ========================================== -->
+    <section class="servicos" id="servicos" role="region" aria-label="Nossos Serviços">
+        <div class="container">
+            <h2 class="section-title">Nossos Serviços</h2>
+            <p class="section-subtitle">Tudo que você precisa para um evento inesquecível</p>
+            <div class="servicos-grid">
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i data-lucide="flame"></i>
+                    </div>
+                    <h3>Churrasco Completo</h3>
+                    <p>Cortes selecionados, preparados na hora por churrasqueiros experientes. Sabor autêntico e irresistível.</p>
+                </div>
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i data-lucide="utensils"></i>
+                    </div>
+                    <h3>Buffet Completo</h3>
+                    <p>Variedade de acompanhamentos, saladas, sobremesas e opções que agradam todos os paladares.</p>
+                </div>
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i data-lucide="users"></i>
+                    </div>
+                    <h3>Equipe & Garçons</h3>
+                    <p>Profissionais treinados para garantir o melhor atendimento durante todo o evento.</p>
+                </div>
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <i data-lucide="package"></i>
+                    </div>
+                    <h3>Estrutura Completa</h3>
+                    <p>Churrasqueira, utensílios, mesas, organização e tudo necessário para seu evento funcionar perfeitamente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+        SEÇÃO EVENTOS QUE ATENDEMOS
+        ========================================== -->
+    <section class="eventos" id="eventos" role="region" aria-label="Eventos que Atendemos">
+        <div class="container">
+            <h2 class="section-title">Eventos que Atendemos</h2>
+            <p class="section-subtitle">Sempre preparados para tornar seu momento especial</p>
+            <div class="eventos-grid">
+                <div class="evento-card">
+                    <div class="evento-icon">
+                        <i data-lucide="cake"></i>
+                    </div>
+                    <h3>Aniversários</h3>
+                    <p>Celebre mais um ano de vida com sabor e estilo.</p>
+                </div>
+                <div class="evento-card">
+                    <div class="evento-icon">
+                        <i data-lucide="wine"></i>
+                    </div>
+                    <h3>Coquetéis</h3>
+                    <p>Eventos elegantes e sofisticados com cardápio especial.</p>
+                </div>
+                <div class="evento-card">
+                    <div class="evento-icon">
+                        <i data-lucide="graduation-cap"></i>
+                    </div>
+                    <h3>Formaturas</h3>
+                    <p>Comemore essa conquista marcante com churrasco completo.</p>
+                </div>
+                <div class="evento-card">
+                    <div class="evento-icon">
+                        <i data-lucide="handshake"></i>
+                    </div>
+                    <h3>Confraternizações</h3>
+                    <p>Una sua equipe com um evento delicioso e bem organizado.</p>
+                </div>
+                <div class="evento-card">
+                    <div class="evento-icon">
+                        <i data-lucide="briefcase"></i>
+                    </div>
+                    <h3>Eventos Corporativos</h3>
+                    <p>Lançamentos, reuniões e comemorações empresariais.</p>
+                </div>
+                <div class="evento-card">
+                    <div class="evento-icon">
+                        <i data-lucide="heart"></i>
+                    </div>
+                    <h3>Casamentos</h3>
+                    <p>Torne seu casamento único com nosso buffet especial.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+        SEÇÃO COMO FUNCIONA
+        ========================================== -->
+    <section class="como-funciona" id="como-funciona" role="region" aria-label="Como Funciona">
+        <div class="container">
+            <h2 class="section-title">Como Funciona</h2>
+            <p class="section-subtitle">Simples e rápido, do contato ao evento</p>
+            <div class="passos">
+                <div class="passo-card">
+                    <div class="passo-numero">1</div>
+                    <div class="passo-content">
+                        <h3>Você nos chama no WhatsApp</h3>
+                        <p>Informe data, local e número de pessoas. Nossa equipe está pronta para atender você.</p>
+                    </div>
+                </div>
+                <div class="passo-card">
+                    <div class="passo-numero">2</div>
+                    <div class="passo-content">
+                        <h3>Enviamos proposta e cardápio</h3>
+                        <p>Receba um cardápio personalizado e proposta detalhada conforme suas necessidades.</p>
+                    </div>
+                </div>
+                <div class="passo-card">
+                    <div class="passo-numero">3</div>
+                    <div class="passo-content">
+                        <h3>Chegamos com equipe e estrutura</h3>
+                        <p>No dia do evento, levamos tudo: churrasqueira, equipamentos, equipe e ingredientes frescos.</p>
+                    </div>
+                </div>
+                <div class="passo-card">
+                    <div class="passo-numero">4</div>
+                    <div class="passo-content">
+                        <h3>Você curte o evento</h3>
+                        <p>Relaxe e aproveite. Nós cuidamos de tudo, do início ao fim, com excelência.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="cta-passos">
+                <a href="https://wa.me/5561999999999?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento%20para%20meu%20evento." target="_blank" class="btn btn-primary">
+                    <i data-lucide="message-circle"></i>
+                    Quero um orçamento agora
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+        SEÇÃO CARDÁPIO / PACOTES
+        ========================================== -->
+    <section class="cardapio" id="cardapio" role="region" aria-label="Cardápio e Pacotes">
+        <div class="container">
+            <h2 class="section-title">Cardápio / Pacotes</h2>
+            <p class="section-subtitle">Escolha o pacote ideal ou personalize conforme seu evento</p>
+            
+            <!-- 
+                ==========================================
+                IMPORTANTE: EDITAR ITENS DO CARDÁPIO AQUI
+                ==========================================
+                Você pode editar os itens de cada pacote abaixo.
+                Para adicionar ou remover itens, modifique as listas <ul> dentro de cada .pacote-card
+            -->
+            
+            <div class="pacotes-grid">
+                <!-- PACOTE ESSENCIAL -->
+                <div class="pacote-card">
+                    <div class="pacote-header">
+                        <h3>Essencial</h3>
+                        <p class="pacote-desc">Para eventos mais simples e descontraídos</p>
+                    </div>
+                    <ul class="pacote-lista">
+                        <li><i data-lucide="check"></i> Frango à passarinho</li>
+                        <li><i data-lucide="check"></i> Linguiça toscana</li>
+                        <li><i data-lucide="check"></i> Pão de alho</li>
+                        <li><i data-lucide="check"></i> Salada verde simples</li>
+                        <li><i data-lucide="check"></i> Arroz e feijão</li>
+                        <li><i data-lucide="check"></i> Farofa</li>
+                        <li><i data-lucide="check"></i> Vinagrete</li>
+                        <li><i data-lucide="check"></i> Equipe básica</li>
+                    </ul>
+                    <a href="https://wa.me/5561999999999?text=Olá!%20Tenho%20interesse%20no%20pacote%20ESSENCIAL.%20Pode%20me%20enviar%20um%20orçamento?" target="_blank" class="btn btn-outline">Orçar este pacote</a>
+                </div>
+
+                <!-- PACOTE COMPLETO (MAIS ESCOLHIDO) -->
+                <div class="pacote-card pacote-featured">
+                    <div class="badge-popular">Mais Escolhido</div>
+                    <div class="pacote-header">
+                        <h3>Completo</h3>
+                        <p class="pacote-desc">O pacote mais pedido, com tudo que você precisa</p>
+                    </div>
+                    <ul class="pacote-lista">
+                        <li><i data-lucide="check"></i> Picanha (corte premium)</li>
+                        <li><i data-lucide="check"></i> Alcatra</li>
+                        <li><i data-lucide="check"></i> Frango à passarinho</li>
+                        <li><i data-lucide="check"></i> Linguiça toscana e calabresa</li>
+                        <li><i data-lucide="check"></i> Pão de alho especial</li>
+                        <li><i data-lucide="check"></i> 3 tipos de salada</li>
+                        <li><i data-lucide="check"></i> Arroz, feijão, farofa e vinagrete</li>
+                        <li><i data-lucide="check"></i> Maionese caseira</li>
+                        <li><i data-lucide="check"></i> Queijo coalho grelhado</li>
+                        <li><i data-lucide="check"></i> Equipe completa + garçons</li>
+                        <li><i data-lucide="check"></i> Estrutura completa</li>
+                    </ul>
+                    <a href="https://wa.me/5561999999999?text=Olá!%20Tenho%20interesse%20no%20pacote%20COMPLETO.%20Pode%20me%20enviar%20um%20orçamento?" target="_blank" class="btn btn-primary">Orçar este pacote</a>
+                </div>
+
+                <!-- PACOTE PREMIUM -->
+                <div class="pacote-card">
+                    <div class="pacote-header">
+                        <h3>Premium</h3>
+                        <p class="pacote-desc">Para eventos exclusivos e sofisticados</p>
+                    </div>
+                    <ul class="pacote-lista">
+                        <li><i data-lucide="check"></i> Picanha premium (angus/black angus)</li>
+                        <li><i data-lucide="check"></i> Costela bovina na churrasqueira</li>
+                        <li><i data-lucide="check"></i> Maminha, alcatra e fraldinha</li>
+                        <li><i data-lucide="check"></i> Frango à passarinho especial</li>
+                        <li><i data-lucide="check"></i> Linguiças artesanais premium</li>
+                        <li><i data-lucide="check"></i> Queijo coalho e queijo provolone</li>
+                        <li><i data-lucide="check"></i> Pão de alho gourmet</li>
+                        <li><i data-lucide="check"></i> 5 tipos de salada (incluindo Caesar)</li>
+                        <li><i data-lucide="check"></i> Buffet de acompanhamentos completo</li>
+                        <li><i data-lucide="check"></i> Sobremesas especiais</li>
+                        <li><i data-lucide="check"></i> Equipe premium + coordenação de evento</li>
+                        <li><i data-lucide="check"></i> Estrutura completa + decoração básica</li>
+                    </ul>
+                    <a href="https://wa.me/5561999999999?text=Olá!%20Tenho%20interesse%20no%20pacote%20PREMIUM.%20Pode%20me%20enviar%20um%20orçamento?" target="_blank" class="btn btn-outline">Orçar este pacote</a>
+                </div>
+            </div>
+            
+            <p class="cardapio-note">
+                <i data-lucide="info"></i>
+                <strong>Cardápio personalizável:</strong> Todos os pacotes podem ser ajustados conforme suas preferências e necessidades do evento.
+            </p>
+        </div>
+    </section>
+
+    <!-- ==========================================
+        SEÇÃO GALERIA
+        ========================================== -->
+    <section class="galeria" id="galeria" role="region" aria-label="Galeria de Fotos">
+        <div class="container">
+            <h2 class="section-title">Galeria</h2>
+            <p class="section-subtitle">Alguns momentos dos nossos eventos</p>
+            <div class="galeria-grid" id="galeriaGrid">
+                <!-- 
+                    ==========================================
+                    IMPORTANTE: TROCAR IMAGENS AQUI
+                    ==========================================
+                    Substitua os placeholders abaixo pelas suas imagens reais.
+                    Formato recomendado: JPG ou WebP, otimizadas para web (máx 500KB por imagem)
+                    Coloque as imagens na pasta /images/galeria/
+                    Exemplo: <img src="images/galeria/evento-1.jpg" alt="Descrição da imagem">
+                -->
+                <div class="galeria-item" data-image="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800&q=80">
+                    <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800&q=80" alt="Churrasco em evento" loading="lazy">
+                    <div class="galeria-overlay">
+                        <i data-lucide="zoom-in"></i>
+                    </div>
+                </div>
+                <div class="galeria-item" data-image="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=800&q=80">
+                    <img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=800&q=80" alt="Buffet completo" loading="lazy">
+                    <div class="galeria-overlay">
+                        <i data-lucide="zoom-in"></i>
+                    </div>
+                </div>
+                <div class="galeria-item" data-image="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?w=800&q=80">
+                    <img src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?w=800&q=80" alt="Churrasqueira em ação" loading="lazy">
+                    <div class="galeria-overlay">
+                        <i data-lucide="zoom-in"></i>
+                    </div>
+                </div>
+                <div class="galeria-item" data-image="https://images.unsplash.com/photo-1576867757603-05b134ebc379?w=800&q=80">
+                    <img src="https://images.unsplash.com/photo-1576867757603-05b134ebc379?w=800&q=80" alt="Equipe trabalhando" loading="lazy">
+                    <div class="galeria-overlay">
+                        <i data-lucide="zoom-in"></i>
+                    </div>
+                </div>
+                <div class="galeria-item" data-image="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=80">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=80" alt="Prato servido" loading="lazy">
+                    <div class="galeria-overlay">
+                        <i data-lucide="zoom-in"></i>
+                    </div>
+                </div>
+                <div class="galeria-item" data-image="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&q=80">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&q=80" alt="Evento em andamento" loading="lazy">
+                    <div class="galeria-overlay">
+                        <i data-lucide="zoom-in"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox para galeria -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Fechar">
+            <i data-lucide="x"></i>
+        </button>
+        <img src="" alt="" id="lightboxImage">
+        <button class="lightbox-prev" id="lightboxPrev" aria-label="Imagem anterior">
+            <i data-lucide="chevron-left"></i>
+        </button>
+        <button class="lightbox-next" id="lightboxNext" aria-label="Próxima imagem">
+            <i data-lucide="chevron-right"></i>
+        </button>
+    </div>
+
+    <!-- ==========================================
+        SEÇÃO DEPOIMENTOS
+        ========================================== -->
+    <section class="depoimentos" id="depoimentos" role="region" aria-label="Depoimentos de Clientes">
+        <div class="container">
+            <h2 class="section-title">O que nossos clientes dizem</h2>
+            <div class="depoimentos-header">
+                <div class="estrelas-grandes">
+                    <i data-lucide="star" class="star-filled"></i>
+                    <i data-lucide="star" class="star-filled"></i>
+                    <i data-lucide="star" class="star-filled"></i>
+                    <i data-lucide="star" class="star-filled"></i>
+                    <i data-lucide="star" class="star-filled"></i>
+                </div>
+                <p class="depoimentos-stats">
+                    <!-- EDITAR: Número de eventos realizados -->
+                    <strong>+ de 200 eventos realizados</strong> com satisfação garantida
+                </p>
+            </div>
+            <div class="depoimentos-grid">
+                <!-- 
+                    ==========================================
+                    IMPORTANTE: EDITAR DEPOIMENTOS AQUI
+                    ==========================================
+                    Você pode adicionar, remover ou editar os depoimentos abaixo.
+                    Para adicionar mais depoimentos, copie um bloco .depoimento-card e cole antes do fechamento de .depoimentos-grid
+                -->
+                <div class="depoimento-card">
+                    <div class="depoimento-estrelas">
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                    </div>
+                    <p class="depoimento-texto">
+                        "Serviço impecável! A equipe chegou pontualmente, tudo estava muito bem organizado e o sabor das carnes estava incrível. Super recomendo!"
+                    </p>
+                    <div class="depoimento-autor">
+                        <strong>Camila Santos</strong>
+                        <span>Aniversário 30 anos</span>
+                    </div>
+                </div>
+                <div class="depoimento-card">
+                    <div class="depoimento-estrelas">
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                    </div>
+                    <p class="depoimento-texto">
+                        "Contratamos para a formatura da empresa e foi um sucesso! Cardápio personalizado, atendimento rápido e profissionais muito educados."
+                    </p>
+                    <div class="depoimento-autor">
+                        <strong>Roberto Almeida</strong>
+                        <span>Formatura Corporativa</span>
+                    </div>
+                </div>
+                <div class="depoimento-card">
+                    <div class="depoimento-estrelas">
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                    </div>
+                    <p class="depoimento-texto">
+                        "Melhor churrasqueiro que já contratamos! Desde o primeiro contato até a limpeza final, tudo perfeito. Vale cada centavo!"
+                    </p>
+                    <div class="depoimento-autor">
+                        <strong>Patrícia Costa</strong>
+                        <span>Confraternização Familiar</span>
+                    </div>
+                </div>
+                <div class="depoimento-card">
+                    <div class="depoimento-estrelas">
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                    </div>
+                    <p class="depoimento-texto">
+                        "Organização impecável, carnes de primeira qualidade e equipe super atenciosa. Meu evento foi um sucesso graças ao Ned's Grill!"
+                    </p>
+                    <div class="depoimento-autor">
+                        <strong>Marcos Oliveira</strong>
+                        <span>Casamento</span>
+                    </div>
+                </div>
+                <div class="depoimento-card">
+                    <div class="depoimento-estrelas">
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                    </div>
+                    <p class="depoimento-texto">
+                        "Atendimento rápido no WhatsApp, proposta clara e serviço no dia perfeito. Recomendo de olhos fechados!"
+                    </p>
+                    <div class="depoimento-autor">
+                        <strong>Ana Paula</strong>
+                        <span>Coquetel Corporativo</span>
+                    </div>
+                </div>
+                <div class="depoimento-card">
+                    <div class="depoimento-estrelas">
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                        <i data-lucide="star" class="star-filled"></i>
+                    </div>
+                    <p class="depoimento-texto">
+                        "Picanha perfeita, acompanhamentos deliciosos e preço justo. Já fechei o próximo evento com eles!"
+                    </p>
+                    <div class="depoimento-autor">
+                        <strong>Carlos Mendes</strong>
+                        <span>Aniversário 50 anos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+        SEÇÃO DIFERENCIAIS
+        ========================================== -->
+    <section class="diferenciais" role="region" aria-label="Diferenciais">
+        <div class="container">
+            <h2 class="section-title">Por que escolher o Ned's Grill Buffet?</h2>
+            <div class="diferenciais-grid">
+                <div class="diferencial-card">
+                    <i data-lucide="clock"></i>
+                    <h3>Pontualidade</h3>
+                    <p>Chegamos no horário combinado, sempre.</p>
+                </div>
+                <div class="diferencial-card">
+                    <i data-lucide="beef"></i>
+                    <h3>Qualidade das Carnes</h3>
+                    <p>Cortes selecionados e de primeira qualidade.</p>
+                </div>
+                <div class="diferencial-card">
+                    <i data-lucide="sparkles"></i>
+                    <h3>Organização e Limpeza</h3>
+                    <p>Tudo organizado e limpo, do início ao fim.</p>
+                </div>
+                <div class="diferencial-card">
+                    <i data-lucide="message-circle"></i>
+                    <h3>Atendimento Rápido</h3>
+                    <p>Respostas no WhatsApp em até 1 hora.</p>
+                </div>
+                <div class="diferencial-card">
+                    <i data-lucide="sliders"></i>
+                    <h3>Cardápio Personalizado</h3>
+                    <p>Ajustamos o cardápio conforme seu evento.</p>
+                </div>
+                <div class="diferencial-card">
+                    <i data-lucide="award"></i>
+                    <h3>Equipe Preparada</h3>
+                    <p>Profissionais treinados e experientes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+        SEÇÃO FAQ
+        ========================================== -->
+    <section class="faq" id="faq" role="region" aria-label="Perguntas Frequentes">
+        <div class="container">
+            <h2 class="section-title">Perguntas Frequentes</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Vocês atendem quantas pessoas?</span>
+                        <i data-lucide="chevron-down" class="faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Atendemos eventos de 20 a 500 pessoas. Para eventos maiores, entre em contato que podemos avaliar.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>O cardápio é personalizável?</span>
+                        <i data-lucide="chevron-down" class="faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sim! Todos os nossos pacotes podem ser personalizados conforme suas preferências, restrições alimentares e necessidades do evento. Entre em contato para discutirmos opções.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Vocês levam toda a estrutura?</span>
+                        <i data-lucide="chevron-down" class="faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sim, levamos churrasqueira, equipamentos, utensílios, mesas (se necessário) e tudo que precisamos para o evento. Você só precisa do espaço e energia elétrica básica.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Atendem eventos corporativos?</span>
+                        <i data-lucide="chevron-down" class="faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sim! Atendemos empresas para lançamentos, confraternizações, reuniões e outros eventos corporativos. Temos experiência com empresas de todos os portes.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Como funciona o orçamento?</span>
+                        <i data-lucide="chevron-down" class="faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>É simples! Entre em contato pelo WhatsApp informando data, local, número de pessoas e tipo de evento. Em até 24 horas enviamos uma proposta detalhada e personalizada.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Qual a área de atendimento?</span>
+                        <i data-lucide="chevron-down" class="faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <!-- EDITAR: Área de atendimento -->
+                        <p>Atendemos Brasília/DF e região metropolitana. Para eventos fora dessa área, entre em contato para avaliarmos a viabilidade.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+        SEÇÃO CONTATO
+        ========================================== -->
+    <section class="contato" id="contato" role="region" aria-label="Entre em Contato">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <p class="section-subtitle">Vamos fazer seu evento acontecer</p>
+            <div class="contato-content">
+                <div class="contato-info">
+                    <div class="contato-card-destaque">
+                        <i data-lucide="message-circle"></i>
+                        <h3>Fale Conosco no WhatsApp</h3>
+                        <p>Respostas rápidas e orçamentos personalizados</p>
+                        <!-- EDITAR: Número do WhatsApp (formato: 5561999999999, sem espaços, parênteses ou hífens) -->
+                        <a href="https://wa.me/5561999999999?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento%20para%20meu%20evento." target="_blank" class="btn btn-primary btn-large">
+                            <i data-lucide="message-circle"></i>
+                            Chamar no WhatsApp
+                        </a>
+                    </div>
+                    <div class="contato-detalhes">
+                        <div class="contato-item">
+                            <i data-lucide="map-pin"></i>
+                            <div>
+                                <strong>Área de Atendimento</strong>
+                                <!-- EDITAR: Cidade/região -->
+                                <p>Brasília/DF e região metropolitana</p>
+                            </div>
+                        </div>
+                        <div class="contato-item">
+                            <i data-lucide="clock"></i>
+                            <div>
+                                <strong>Horário de Atendimento</strong>
+                                <!-- EDITAR: Horário -->
+                                <p>Segunda a Sábado: 8h às 20h<br>Domingo: 9h às 18h</p>
+                            </div>
+                        </div>
+                        <div class="contato-item">
+                            <i data-lucide="phone"></i>
+                            <div>
+                                <strong>Telefone</strong>
+                                <!-- EDITAR: Telefone formatado -->
+                                <p>(61) 99999-9999</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contato-form" id="contatoForm" role="form" aria-label="Formulário de contato">
+                    <h3>Ou preencha o formulário</h3>
+                    <div class="form-group">
+                        <label for="nome">Nome Completo *</label>
+                        <input type="text" id="nome" name="nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefone">Telefone/WhatsApp *</label>
+                        <input type="tel" id="telefone" name="telefone" placeholder="(61) 99999-9999" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="data">Data do Evento *</label>
+                            <input type="date" id="data" name="data" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="pessoas">Nº de Pessoas *</label>
+                            <input type="number" id="pessoas" name="pessoas" min="1" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="tipo">Tipo de Evento *</label>
+                        <select id="tipo" name="tipo" required>
+                            <option value="">Selecione...</option>
+                            <option value="aniversario">Aniversário</option>
+                            <option value="coquetel">Coquetel</option>
+                            <option value="formatura">Formatura</option>
+                            <option value="confraternizacao">Confraternização</option>
+                            <option value="corporativo">Evento Corporativo</option>
+                            <option value="casamento">Casamento</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem (opcional)</label>
+                        <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte-nos mais sobre seu evento..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-large">
+                        <i data-lucide="send"></i>
+                        Enviar Solicitação
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mensagem de sucesso do formulário (oculta inicialmente) -->
+    <div class="form-success" id="formSuccess" style="display: none;" role="dialog" aria-labelledby="formSuccessTitle" aria-modal="true">
+        <div class="form-success-content">
+            <i data-lucide="check-circle"></i>
+            <h3 id="formSuccessTitle">Mensagem enviada com sucesso!</h3>
+            <p>Recebemos sua solicitação. Em breve entraremos em contato pelo WhatsApp.</p>
+            <button class="btn btn-primary" onclick="document.getElementById('formSuccess').style.display='none'" aria-label="Fechar mensagem">Fechar</button>
+        </div>
+    </div>
+    </main>
+
+    <!-- ==========================================
+        BOTÃO WHATSAPP FLUTUANTE (STICKY)
+        ========================================== -->
+    <a href="https://wa.me/5561999999999?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento%20para%20meu%20evento." target="_blank" class="whatsapp-float" aria-label="Fale conosco no WhatsApp" role="button">
+        <i data-lucide="message-circle"></i>
+        <span>Fale Conosco</span>
+    </a>
+    <!-- ==========================================
+        FOOTER
+        ========================================== -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Ned's Grill Buffet</h3>
+                    <p>Churrasco com experiência.</p>
+                    <p>Transformando seus eventos em momentos inesquecíveis com sabor e organização premium.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="#cardapio">Cardápio</a></li>
+                        <li><a href="#galeria">Galeria</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Redes Sociais</h4>
+                    <div class="footer-social">
+                        <!-- EDITAR: Link do Instagram -->
+                        <a href="https://instagram.com/nedsgrillbuffet" target="_blank" aria-label="Instagram">
+                            <i data-lucide="instagram"></i>
+                            <span>@nedsgrillbuffet</span>
+                        </a>
+                        <a href="https://wa.me/5561999999999" target="_blank" aria-label="WhatsApp">
+                            <i data-lucide="message-circle"></i>
+                            <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ned's Grill Buffet. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
