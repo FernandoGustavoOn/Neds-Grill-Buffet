@@ -2,9 +2,9 @@
 
 Landing page moderna e responsiva para churrasqueiro com buffet completo.
 
-## 🚀 Como Usar
+## 🚀 Link https://neds-grill-buffet.vercel.app/
 
-1. **Abra o arquivo `index.html`** em seu navegador
+1. **Abra o link  em seu navegador
 2. Não é necessário servidor ou instalação - funciona como site estático
 
 ## 📝 Onde Editar Informações Importantes
